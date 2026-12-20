@@ -35,8 +35,9 @@ main {
 }
 
 .parent {
-    width: 50%;
+    width: 500px;
     height: 500px;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     row-gap: 5px;
@@ -79,7 +80,9 @@ main {
     }
 
     .parent {
+        width: 50%;
         height: 400px;
+        flex-shrink: 1;
     }
 
     .right {
