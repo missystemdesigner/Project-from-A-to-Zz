@@ -31,7 +31,7 @@ main {
 #box {
     width: 100%;
     display: flex;
-    column-gap: 11px;
+    gap: 11px;
 }
 
 .parent {
@@ -74,7 +74,7 @@ main {
 }
 
 /* Tablet */
-@media screen and (max-width: 900px) {
+@media screen and (min-width: 601px) and (max-width: 1100px) {
     main {
         width: 95%;
     }
@@ -86,6 +86,7 @@ main {
     }
 
     .right {
+        flex: 1;
         padding: 12px;
     }
 }
