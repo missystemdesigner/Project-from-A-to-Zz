@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -20,26 +21,22 @@ img {
 }
 
 main {
-
     width: 90%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    /* height: auto;background-color: green; */
 }
 
 #box {
     width: 100%;
-    /* background-color: aqua; */
     display: flex;
     column-gap: 11px;
 }
 
 .parent {
-    width: 500px;
+    width: 50%;
     height: 500px;
-    /* background-color: red; */
     display: flex;
     flex-direction: column;
     row-gap: 5px;
@@ -62,15 +59,49 @@ main {
 .child-buttom {
     width: 50%;
     background-color: rgb(237, 164, 164);
-
 }
 
 .right {
-    /* background-color: orange; */
     color: black;
     border: 1px solid #ccc;
     padding: 17px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Tablet */
+@media screen and (max-width: 900px) {
+    main {
+        width: 95%;
+    }
+
+    .parent {
+        height: 400px;
+    }
+
+    .right {
+        padding: 12px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    #box {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+
+    .parent {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .right {
+        width: 100%;
+        min-height: 200px;
+    }
 }
